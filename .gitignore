@@ -1,0 +1,35 @@
+# Build directories (CMake outputs)
+cmake-build-*/
+build/
+Debug/
+Release/
+
+# CMake generated files
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CMakeFiles/
+
+# CLion / IDE
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Compiled binaries (si jamais)
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Logs
+*.log
